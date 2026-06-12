@@ -1,0 +1,247 @@
+.hero{
+    display: flex;
+}
+.data{
+    padding: 20px;
+    padding-left: 62px;
+    padding-top: 150px;
+}
+
+.name{
+    margin-bottom: 20px;
+}
+.image {
+  width: 350px;
+  height: 350px;
+
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 4px solid #00ff99;
+
+  box-shadow:
+    0 0 20px #00ff99,
+    0 0 40px rgba(0, 255, 153, 0.4);
+
+  transition: 0.9s ease;
+}
+
+.image:hover {
+  transform: scale(1.05);
+}
+.image {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.image {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+  
+}
+.skills{
+  padding-top: 100px;
+  display: flex;
+}
+.l{
+  border: 1px solid rgb(32, 36, 32);
+  margin: 10px;
+  border-radius: 25px;
+  height: 76px;
+  width: 250px;
+  padding: 10px;
+  background-color: rgb(17, 14, 12);
+  color: #0cf145;
+}
+.fl{
+  display: flex;
+}
+.sl{
+  display: flex;
+}
+.l1{
+   border: 1px solid rgb(32, 36, 32);
+  margin: 10px;
+  border-radius: 25px;
+  height: 76px;
+  width: 200px;
+  padding: 30px;
+  margin-bottom: 35px;
+  background-color: rgb(17, 14, 12);
+  color: #0cf145;
+}
+.skillset{
+  margin-top: 100px;
+  margin-left: 45px;
+ 
+}
+.l1:hover {
+  color: #00ff99;
+  transform:scale(1.05)
+}
+.l:hover {
+  color: #00ff99;
+  transform:scale(1.05)
+}
+
+
+.l {
+  background: rgba(20, 20, 20, 0.9);
+  color: #00ff66;
+  border: 1px solid rgba(0, 255, 102, 0.15);
+  border-radius: 20px;
+  padding: 20px 30px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  
+}
+
+/* Hover Effect */
+.l:hover {
+  color: #fff;
+  border-color: #00ff66;
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 0 10px rgba(0, 255, 102, 0.5),
+    0 0 25px rgba(0, 255, 102, 0.4),
+    0 0 50px rgba(0, 255, 102, 0.3),
+    0 0 80px rgba(0, 255, 102, 0.2);
+}
+
+/* Green Fog Effect */
+.l::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  background: radial-gradient(
+    circle,
+    rgba(0, 255, 102, 0.25) 0%,
+    transparent 10%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -7;
+}
+
+.l:hover::before {
+  opacity: 0;
+}
+
+/* Animated Border Glow */
+.l::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  pointer-events: none;
+  transition: all 0.5s ease;
+}
+
+.l:hover::after {
+  box-shadow:
+  0 0 px rgba(0, 255, 102, 0.5),
+  0 0 px rgba(0, 255, 102, 0.4),
+  0 0 0px rgba(0, 255, 102, 0.3),
+  0 0 0px rgba(0, 255, 102, 0.2);
+}
+.l1:hover {
+  color: #00ff99;
+  transform:scale(1.05)
+}
+
+
+.l1 {
+  background: rgba(20, 20, 20, 0.9);
+  color: #00ff66;
+  border: 1px solid rgba(0, 255, 102, 0.15);
+  border-radius: 20px;
+  padding: 20px 30px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  
+}
+
+/* Hover Effect */
+.l1:hover {
+  color: #fff;
+  border-color: #00ff66;
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 0 10px rgba(0, 255, 102, 0.5),
+    0 0 25px rgba(0, 255, 102, 0.4),
+    0 0 50px rgba(0, 255, 102, 0.3),
+    0 0 80px rgba(0, 255, 102, 0.2);
+}
+
+/* Green Fog Effect */
+.l1::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  background: radial-gradient(
+    circle,
+    rgba(0, 255, 102, 0.25) 0%,
+    transparent 10%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -7;
+}
+
+.l1:hover::before {
+  opacity: 0;
+}
+
+/* Animated Border Glow */
+.l1::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  pointer-events: none;
+  transition: all 0.5s ease;
+}
+
+.l1:hover::after {
+  box-shadow:
+  0 0 px rgba(0, 255, 102, 0.5),
+  0 0 px rgba(0, 255, 102, 0.4),
+  0 0 0px rgba(0, 255, 102, 0.3),
+  0 0 0px rgba(0, 255, 102, 0.2);
+}
+.name{
+  color: rgb(12,245,12);
+  margin-bottom: 50px;
+}
+.profile{
+  width: 338px;
+  height: 338px;
+  border-radius: 50%;
+  margin-top: 2px;
+  margin-left: 2px;
+}
+.image{
+  margin-left:130px ;
+  margin-top: 50px;
+}
+.para{
+  color: #00ff99;
+  font-weight: 600;
+}
+.sai{
+  padding-right: 20px;
+}
+.s1{
+  color: #0cf145;
+  margin-left: 12px;
+  margin-bottom: 20px;
+}

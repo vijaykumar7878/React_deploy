@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050505;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  height: 80px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 60px;
+
+  background: #000;
+  border-bottom: 1px solid #1a1a1a;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+
+  background: linear-gradient(
+    90deg,
+    rgb(12,245,12)
+  
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Menu */
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links button {
+  background: transparent;
+  border: none;
+
+  color: rgb(12, 245, 12);
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.nav-links button:hover {
+  color: #00ff99;
+  transform: translateY(-2px);
+}
+.content {
+  padding-top: 20px;
+  width: 100%;
+}
+.vlsi{
+  color: #00ff99;
+  font-weight: 600;
+}
